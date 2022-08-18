@@ -1,0 +1,1 @@
+Discussions around this repo will happen in the [PCB Prototyping Community](https://community.element14.com/products/pcbprototyping/) on element14.
